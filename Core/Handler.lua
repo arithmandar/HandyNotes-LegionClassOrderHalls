@@ -1,9 +1,7 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Handler for HandyNotes_LegionClassOrderHalls addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 local next, pairs, select, type = next, pairs, select, type
 local C_Spell = _G.C_Spell
 local GameTooltip, GetSpellInfo, UnitClass = _G.GameTooltip, C_Spell.GetSpellInfo, _G.UnitClass
@@ -12,9 +10,6 @@ local GetTalentInfo = C_Garrison.GetTalentInfo
 
 local WorldMapTooltip = GameTooltip
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 local FOLDER_NAME, private = ...
 
 local LibStub = _G.LibStub

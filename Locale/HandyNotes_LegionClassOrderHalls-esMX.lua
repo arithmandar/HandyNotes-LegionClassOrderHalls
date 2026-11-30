@@ -1,3 +1,6 @@
+-----------------------------------------------------------------------
+-- Locale for HandyNotes_LegionClassOrderHalls addon (esMX)
+-----------------------------------------------------------------------
 local _G = getfenv(0)
 local LibStub = _G.LibStub
 
