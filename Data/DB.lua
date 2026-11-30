@@ -1,13 +1,9 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Data for HandyNotes_LegionClassOrderHalls addon
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
 local pairs = _G.pairs
--- Libraries
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
+
 local _, private = ...
 local LibStub = _G.LibStub
 local L = LibStub("AceLocale-3.0"):GetLocale(private.addon_name)
